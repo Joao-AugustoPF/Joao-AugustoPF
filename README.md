@@ -1,6 +1,6 @@
 # João Augusto Pupo Fagundes
 
-Desenvolvedor Full Stack desde janeiro de 2024, com atuação em TypeScript, Node.js, React e PostgreSQL. Trabalho com sistemas de gestão prisional na BR BIT Sistemas e desenvolvo produtos SaaS web e mobile.
+Desenvolvedor Full Stack desde janeiro de 2024, com atuação em TypeScript, Node.js, React e PostgreSQL. Trabalhei com sistemas de gestão prisional na BR BIT Sistemas e desenvolvo produtos SaaS web e mobile.
 
 [Portfólio](https://joaoaugustopf.com/) · [LinkedIn](https://www.linkedin.com/in/joaoaugustopf/) · [Currículo em português](https://joaoaugustopf.com/joao-augusto-cv.pdf) · [Resume in English](https://joaoaugustopf.com/joao-augusto-cv-en.pdf)
 
@@ -12,6 +12,10 @@ Desenvolvedor Full Stack desde janeiro de 2024, com atuação em TypeScript, Nod
 - Integração de autenticação centralizada e regras de acesso, com testes unitários e de jornadas completas.
 - Manutenção de rotinas de extração de dados em Go, com ajustes no agendamento, tratamento de erros e registros de execução.
 - Manutenção presencial de leitores faciais em duas unidades prisionais, com atuação na integração entre equipamentos, API e sistema legado.
+
+## Integrações na Abrahão
+
+Integrei o Bitrix24 ao Discord para avisar a equipe quando um card avançava de etapa e enviar os dados de go-live registrados no card. Também desenvolvi um painel integrado à API da Abrahão para excluir comandas e números de mesas em lote.
 
 ## Produtos
 
@@ -44,7 +48,7 @@ Curso Engenharia da Computação na SATC. Busco oportunidades remotas no Brasil 
 
 ## Professional background
 
-Full Stack Developer since January 2024, working with TypeScript, Node.js, React and PostgreSQL. At BR BIT Sistemas, I develop correctional management systems, APIs and integrations.
+Full Stack Developer since January 2024, working with TypeScript, Node.js, React and PostgreSQL. At BR BIT Sistemas, I developed correctional management systems, APIs and integrations.
 
 - Development of SAGEP DF for Brazil's Federal District alongside the tech lead, using NestJS/TypeScript APIs and React interfaces for registrations, agreements, inmate work, attendance and financial workflows.
 - Implementation of a fiscal document API in C#/.NET and a Go worker, using PostgreSQL, RabbitMQ and MinIO for XML processing, idempotency and failure handling.
@@ -52,6 +56,10 @@ Full Stack Developer since January 2024, working with TypeScript, Node.js, React
 - Integration of centralized authentication and access rules, with unit tests and end-to-end journey tests.
 - Maintenance of data extraction routines in Go, including scheduling, error handling and execution logs.
 - Onsite maintenance of facial recognition readers at two correctional facilities, working on device integration, APIs and legacy software.
+
+## Integrations at Abrahão
+
+I integrated Bitrix24 with Discord to notify the team when a card moved to the next stage and share go-live details from the card. I also built a dashboard that used Abrahão’s API to delete order tabs and table numbers in batches.
 
 ## Products
 
