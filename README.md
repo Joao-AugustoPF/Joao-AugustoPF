@@ -1,90 +1,56 @@
 # João Augusto Pupo Fagundes
 
-Desenvolvedor Full Stack desde janeiro de 2024, com atuação em TypeScript, Node.js, React e PostgreSQL. Trabalhei com sistemas de gestão prisional na BR BIT Sistemas e desenvolvo produtos SaaS web e mobile.
+Sou **desenvolvedor backend e full stack**. Trabalho com Node.js, TypeScript, NestJS, React e PostgreSQL.
 
-[Portfólio](https://joaoaugustopf.com/) · [LinkedIn](https://www.linkedin.com/in/joaoaugustopf/) · [Currículo em português](https://joaoaugustopf.com/joao-augusto-cv.pdf) · [Resume in English](https://joaoaugustopf.com/joao-augusto-cv-en.pdf)
+Desenvolvo o [Envio Fácil Encomendas](https://enviofacilencomendas.com.br/), plataforma de logística com **mais de 500 usuários cadastrados** e **mais de 1.000 etiquetas emitidas por mês**. Implementei conectores para 10 transportadoras e a importação de pedidos de Shopify, Nuvemshop, Yampi, Tray e Bling.
 
-## Experiência na BR BIT Sistemas
+[Portfólio](https://joaoaugustopf.com/) · [LinkedIn](https://www.linkedin.com/in/joaoaugustopf/) · [CV geral](https://joaoaugustopf.com/joao-augusto-cv.pdf) · [CV Backend](https://joaoaugustopf.com/joao-augusto-cv-backend.pdf) · [CV Full Stack](https://joaoaugustopf.com/joao-augusto-cv-full-stack.pdf)
 
-- Desenvolvimento do SAGEP DF, sistema de gestão prisional para o Distrito Federal, em colaboração com o tech lead. APIs NestJS/TypeScript e interfaces React para cadastros, convênios, trabalho penal, frequência e rotinas financeiras.
-- Estruturação de API de documentos fiscais em C#/.NET e worker em Go, com PostgreSQL, RabbitMQ e MinIO para processamento de XML, idempotência e tratamento de falhas.
-- Implementação de relatórios PDF e Excel, incluindo endpoints, consultas, filtros e integração com o painel.
-- Integração de autenticação centralizada e regras de acesso, com testes unitários e de jornadas completas.
-- Manutenção de rotinas de extração de dados em Go, com ajustes no agendamento, tratamento de erros e registros de execução.
-- Manutenção presencial de leitores faciais em duas unidades prisionais, com atuação na integração entre equipamentos, API e sistema legado.
+## O que desenvolvi
 
-## Integrações na Abrahão
-
-Integrei o Bitrix24 ao Discord para avisar a equipe quando um card avançava de etapa e enviar os dados de go-live registrados no card. Também desenvolvi um painel integrado à API da Abrahão para excluir comandas e números de mesas em lote.
-
-## Produtos
-
-**[Envio Fácil Encomendas](https://enviofacilencomendas.com.br/)**  
-Desenvolvimento de backend, interface web e aplicativo Expo para cotação, emissão de etiquetas, gestão e rastreamento de envios. Integrações com transportadoras, e-commerce e pagamentos, com processamento assíncrono e tratamento de falhas. Produto em operação e manutenção.
-
-**[FLICAPP](https://flicapp.com.br/)**  
-Sou fundador e desenvolvedor da plataforma web e mobile para contratação e gestão de serviços. Trabalho nos fluxos de agendamento, clientes, cobranças e integrações de pagamento com NestJS, Next.js, Expo e PostgreSQL. Produto em desenvolvimento e manutenção.
+- **Envio Fácil.** Para retomar a importação de pedidos após uma falha do Redis, fiz a API gravar os eventos dos webhooks no PostgreSQL antes de enviá-los à fila. Quando o serviço volta, uma rotina recupera os eventos pendentes.
+- **[FLICAPP](https://flicapp.com.br/).** Fundei a plataforma e criei o painel em Next.js e o app em React Native. Integrei Google Calendar, WhatsApp Cloud API, Documenso, Mercado Pago e NFS-e Nacional. O assistente de IA que desenvolvi verifica permissões e pede confirmação antes de remarcar um atendimento.
+- **BR BIT Sistemas.** Desenvolvi APIs REST em NestJS e telas em React para contratos, frequência e folha de pagamento no SAGEP Laboral DF. Contribuí para os testes E2E do fluxo financeiro. Em julho de 2026, a equipe registrou 1.000 execuções consecutivas com sucesso em Docker, sem novas tentativas. Também desenvolvi uma API em C#/.NET e um worker em Go com RabbitMQ para processar documentos fiscais.
+- **Abrahão.** Criei um painel para excluir comandas e números de mesas em lote. Integrei o Bitrix24 ao Discord para avisar a equipe sobre mudanças de etapa e compartilhar os dados de entrada em operação de cada cliente.
 
 ## Código público
 
-| Projeto | Implementação e escopo |
+| Projeto | O que você pode conferir |
 | --- | --- |
-| [NFC Trace API](https://github.com/Joao-AugustoPF/nfc-trace-api) | Backend experimental do meu TCC, com NestJS, TypeScript e PostgreSQL. Idempotência, eventos persistidos, Transactional Outbox, testes e OpenAPI. Validação final com hardware NFC pendente. |
-| [Projeto de Ajuda](https://github.com/Joao-AugustoPF/projeto-de-ajuda) | MVP web e mobile para coordenar ajuda automotiva por localização, com NestJS, Next.js, Expo, PostGIS e comunicação em tempo real. |
-| [CS2 Coach](https://github.com/Joao-AugustoPF/cs2-coach) | Protótipo de análise de partidas de CS2 com API NestJS, worker Go, NATS JetStream e armazenamento S3/MinIO. |
-| [Montador de Cubo Mágico](https://github.com/Joao-AugustoPF/rubiks-cube-solver-bot) | Scanner, solver 3x3 e controle de execução com Next.js, TypeScript e contrato de comunicação com ESP32. Validação mecânica em hardware pendente. |
+| [NFC Trace API](https://github.com/Joao-AugustoPF/nfc-trace-api) | API do meu TCC em NestJS e PostgreSQL. Os testes em Jest cobrem leituras repetidas, falhas de gravação e recuperação de eventos da outbox transacional. A validação com hardware NFC está pendente. |
+| [Projeto de Ajuda](https://github.com/Joao-AugustoPF/projeto-de-ajuda) | MVP web e mobile que usa PostGIS e comunicação em tempo real para coordenar ajuda automotiva por localização. |
+| [CS2 Coach](https://github.com/Joao-AugustoPF/cs2-coach) | Protótipo de análise de partidas com API NestJS, worker em Go, NATS JetStream e armazenamento S3/MinIO. |
+| [Montador de Cubo Mágico](https://github.com/Joao-AugustoPF/rubiks-cube-solver-bot) | Leitura das faces, solução do cubo 3×3 e comunicação com ESP32. A validação mecânica ainda está pendente. |
 
-## Tecnologias utilizadas
-
-- **Frontend e mobile:** React, Next.js, TypeScript, Tailwind CSS, React Native e Expo.
-- **Backend:** Node.js, NestJS, Express, C#/.NET e Go.
-- **Dados e processamento:** PostgreSQL, Redis, RabbitMQ e MinIO.
-- **Testes e ferramentas:** testes unitários, de integração e E2E, OpenAPI, Docker, Git e CI/CD.
-
-Curso Engenharia da Computação na SATC. Busco oportunidades remotas no Brasil como Full Stack Pleno ou Backend Node.js/TypeScript.
+Busco oportunidades de **backend ou full stack**, de preferência remotas ou híbridas. Curso Engenharia da Computação na SATC, com conclusão prevista para julho de 2027. Tenho inglês B2 pelo Michigan English Test.
 
 <details>
-<summary>English</summary>
+<summary>English · Backend &amp; Full Stack Developer</summary>
 
-## Professional background
+## Backend & Full Stack Developer
 
-Full Stack Developer since January 2024, working with TypeScript, Node.js, React and PostgreSQL. At BR BIT Sistemas, I developed correctional management systems, APIs and integrations.
+I build REST APIs and web and mobile apps with Node.js, TypeScript, NestJS, React and PostgreSQL.
 
-- Development of SAGEP DF for Brazil's Federal District alongside the tech lead, using NestJS/TypeScript APIs and React interfaces for registrations, agreements, inmate work, attendance and financial workflows.
-- Implementation of a fiscal document API in C#/.NET and a Go worker, using PostgreSQL, RabbitMQ and MinIO for XML processing, idempotency and failure handling.
-- Implementation of PDF and Excel reports, including endpoints, queries, filters and dashboard integration.
-- Integration of centralized authentication and access rules, with unit tests and end-to-end journey tests.
-- Maintenance of data extraction routines in Go, including scheduling, error handling and execution logs.
-- Onsite maintenance of facial recognition readers at two correctional facilities, working on device integration, APIs and legacy software.
+I develop [Envio Fácil Encomendas](https://enviofacilencomendas.com.br/), a logistics platform with **over 500 registered users** that issues **more than 1,000 shipping labels a month**. I built connectors for 10 carriers and order imports for Shopify, Nuvemshop, Yampi, Tray and Bling.
 
-## Integrations at Abrahão
+[Portfolio](https://joaoaugustopf.com/) · [LinkedIn](https://www.linkedin.com/in/joaoaugustopf/) · [General CV](https://joaoaugustopf.com/joao-augusto-cv-en.pdf) · [Backend CV](https://joaoaugustopf.com/joao-augusto-cv-backend-en.pdf) · [Full Stack CV](https://joaoaugustopf.com/joao-augusto-cv-full-stack-en.pdf)
 
-I integrated Bitrix24 with Discord to notify the team when a card moved to the next stage and share go-live details from the card. I also built a dashboard that used Abrahão’s API to delete order tabs and table numbers in batches.
+## What I built
 
-## Products
-
-**[Envio Fácil Encomendas](https://enviofacilencomendas.com.br/)**  
-Backend, web and Expo app development for shipping quotes, label generation, shipment management and tracking. Carrier, e-commerce and payment integrations with asynchronous processing and failure handling. The product is in operation and maintenance.
-
-**[FLICAPP](https://flicapp.com.br/)**  
-Founder and developer of a web and mobile platform for hiring and managing services. Scheduling, customer management, billing and payment integrations with NestJS, Next.js, Expo and PostgreSQL. The product is under development and maintenance.
+- **Envio Fácil.** To resume order imports after a Redis outage, I made the API store webhook events in PostgreSQL before queuing them. A recovery job picks up pending events once Redis is back online.
+- **[FLICAPP](https://flicapp.com.br/).** I founded the platform and built its Next.js dashboard and React Native app. I integrated Google Calendar, WhatsApp Cloud API, Documenso, Mercado Pago and Brazil’s NFS-e invoicing system. The AI assistant I built checks permissions and asks for confirmation before rescheduling an appointment.
+- **BR BIT Sistemas.** I built NestJS REST APIs and React screens for contracts, attendance and payroll in SAGEP Laboral DF. I contributed to end-to-end tests for the financial workflow. In July 2026, the team recorded 1,000 consecutive successful runs in Docker without retries. I also built a C#/.NET API and a Go worker that used RabbitMQ to process electronic invoices.
+- **Abrahão.** I built a dashboard for deleting order tabs and table numbers in batches. I connected Bitrix24 to Discord to notify the team when a card changed stages and share each customer’s go-live details.
 
 ## Public code
 
-| Project | Implementation and scope |
+| Project | What to explore |
 | --- | --- |
-| [NFC Trace API](https://github.com/Joao-AugustoPF/nfc-trace-api) | Experimental undergraduate thesis backend with NestJS, TypeScript and PostgreSQL. Idempotency, persisted events, Transactional Outbox, tests and OpenAPI. Final NFC hardware validation is pending. |
-| [Projeto de Ajuda](https://github.com/Joao-AugustoPF/projeto-de-ajuda) | Web and mobile MVP for coordinating automotive assistance by location, using NestJS, Next.js, Expo, PostGIS and real-time communication. |
-| [CS2 Coach](https://github.com/Joao-AugustoPF/cs2-coach) | CS2 match analysis prototype with a NestJS API, Go worker, NATS JetStream and S3/MinIO storage. |
-| [Montador de Cubo Mágico](https://github.com/Joao-AugustoPF/rubiks-cube-solver-bot) | Scanner, 3x3 solver and execution control with Next.js, TypeScript and an ESP32 communication contract. Mechanical hardware validation is pending. |
+| [NFC Trace API](https://github.com/Joao-AugustoPF/nfc-trace-api) | NestJS and PostgreSQL API for my undergraduate thesis. Jest tests cover duplicate scans, failed writes and recovery of transactional outbox events. NFC hardware validation is pending. |
+| [Projeto de Ajuda](https://github.com/Joao-AugustoPF/projeto-de-ajuda) | Web and mobile MVP using PostGIS and real-time communication to coordinate roadside assistance by location. |
+| [CS2 Coach](https://github.com/Joao-AugustoPF/cs2-coach) | Match analysis prototype with a NestJS API, a Go worker, NATS JetStream and S3/MinIO storage. |
+| [Montador de Cubo Mágico](https://github.com/Joao-AugustoPF/rubiks-cube-solver-bot) | Face scanner, 3×3 cube solver and ESP32 communication interface. Mechanical validation is pending. |
 
-## Technologies used
-
-- **Frontend and mobile:** React, Next.js, TypeScript, Tailwind CSS, React Native and Expo.
-- **Backend:** Node.js, NestJS, Express, C#/.NET and Go.
-- **Data and processing:** PostgreSQL, Redis, RabbitMQ and MinIO.
-- **Testing and tools:** unit, integration and end-to-end tests, OpenAPI, Docker, Git and CI/CD.
-
-I am studying Computer Engineering at SATC and looking for remote opportunities in Brazil as a Mid-level Full Stack Developer or Node.js/TypeScript Backend Developer.
+I’m looking for a **backend or full-stack role**, preferably remote or hybrid. I’m studying Computer Engineering at SATC and expect to graduate in July 2027. I scored B2 on the Michigan English Test.
 
 </details>
